@@ -13,3 +13,23 @@ int main() {
             scanf("%d",&x);
         }while(x>0);
         printf("le nombre que tu as saisi est %d\n",x);
+         if(x%2==0){
+        somme+=x;
+        cpt++ ;
+
+     }
+     if(x%2!=0){
+        cptimpair++
+     }
+     }
+     moy=somme/cpt;
+     printf("la moyenne est: %f",moy);
+     printf("Le nombre de nombre impair est : %f",moyimp),
+
+
+
+
+
+
+return 0;
+}
